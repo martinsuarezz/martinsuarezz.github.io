@@ -7929,6 +7929,9 @@ button.bg-dark:focus {
   .float-sm-none {
     float: none !important;
   }
+  h1 {
+    font-size: 1.5rem;
+  }
 }
 
 @media (min-width: 768px) {
@@ -7964,6 +7967,9 @@ button.bg-dark:focus {
   }
   .float-xl-none {
     float: none !important;
+  }
+  h1 {
+    font-size: 3rem;
   }
 }
 
